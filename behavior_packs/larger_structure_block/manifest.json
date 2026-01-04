@@ -1,0 +1,26 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Larger structure blocks",
+    "description": "A Minecraft Bedrock addon to allow the auto creation of structures to help with building.",
+    "uuid": "cab4b777-bb1b-42b1-8356-3b8d72d6aeb3",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "description": "Script resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "e04c61aa-2c4d-4eeb-b07e-cab8d65a363a",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": [2, 4, 0]
+    }
+  ]
+}
