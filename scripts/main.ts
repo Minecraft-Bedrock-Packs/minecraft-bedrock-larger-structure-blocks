@@ -1,11 +1,11 @@
-import { world, system } from "@minecraft/server";
+import { system } from "@minecraft/server";
 
-function mainTick() {
-  if (system.currentTick % 100 === 0) {
-    world.sendMessage("Hello starter! Tick: " + system.currentTick);
-  }
+import { registerSetCommand } from "./commands/set";
 
-  system.run(mainTick);
-}
+// const MAX_X = 64;
+// const MAX_Y = 384;
+// const MAX_Z = 64;
 
-system.run(mainTick);
+system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
+  registerSetCommand(customCommandRegistry);
+});
